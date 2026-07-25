@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Typing Speed Test — Hill</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar glass">
+      <div class="title">🚀 Typing Speed Test</div>
+      <div class="controls">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <button id="restartBtn" class="btn">Restart</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel glass stats">
+        <div class="stat">
+          <div class="label">Time</div>
+          <div id="timer" class="value">30s</div>
+          <input id="durationSelect" class="duration-select" type="number" min="5" max="600" step="1" value="30" aria-label="Set test duration in seconds">
+        </div>
+        <div class="stat">
+          <div class="label">WPM</div>
+          <div id="wpm" class="value">0</div>
+        </div>
+        <div class="stat">
+          <div class="label">Accuracy</div>
+          <div id="accuracy" class="value">100%</div>
+        </div>
+      </section>
+
+      <section class="panel glass test-area">
+        <div class="prompt">Type the words below — short & fun.</div>
+        <div id="textDisplay" class="text-display" aria-hidden="true"></div>
+
+        <textarea id="input" class="input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Start typing..." ></textarea>
+
+        <div class="progress-wrap">
+          <div id="progress" class="progress"></div>
+        </div>
+
+        <div class="actions">
+          <button id="startBtn" class="btn primary">Start</button>
+          <div class="small muted">Tip: press any key to start</div>
+        </div>
+      </section>
+
+      <section class="panel glass leaderboard">
+        <div class="lb-head">
+          <h3>Leaderboard</h3>
+          <button id="clearLb" class="link-btn">Clear</button>
+        </div>
+        <ol id="leaderboardList" class="lb-list"></ol>
+      </section>
+    </main>
+
+    <footer class="footer">Ranks: 🐢 Slow Turtle • 🚶 Walking Human • 🏃 Speed Runner • 🚀 Rocket Typist • ⚡ Keyboard Ninja</footer>
+  </div>
+
+  <canvas id="confettiCanvas" class="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

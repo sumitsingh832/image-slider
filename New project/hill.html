@@ -1,0 +1,96 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Hill — Simple Attractive Project</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="nav">
+		<div class="container">
+			<h1 class="brand">Hill</h1>
+			<nav>
+				<a href="#features">Features</a>
+				<a href="#about">About</a>
+				<a class="btn" href="#">Get Started</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<div class="hero-copy">
+					<h2>Beautiful, simple landing for your idea</h2>
+					<p>Lightweight, responsive, and easy to customize — a charming starting point for demos and small projects.</p>
+					<p class="hero-actions">
+						<a class="btn large" href="#features">Explore</a>
+						<a class="link" href="#about">Learn more</a>
+					</p>
+				</div>
+				<div class="hero-art" aria-hidden="true">
+					<!-- Decorative SVG hills -->
+					<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" class="scene">
+						<defs>
+							<linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+								<stop offset="0%" stop-color="#7dd3fc" />
+								<stop offset="100%" stop-color="#60a5fa" />
+							</linearGradient>
+							<linearGradient id="sun" x1="0" x2="1">
+								<stop offset="0%" stop-color="#fff59d" />
+								<stop offset="100%" stop-color="#ffb86b" />
+							</linearGradient>
+						</defs>
+						<rect width="100%" height="100%" fill="url(#sky)" />
+						<g class="clouds">
+							<ellipse class="cloud c1" cx="150" cy="70" rx="60" ry="24" fill="#ffffffaa"></ellipse>
+							<ellipse class="cloud c2" cx="320" cy="40" rx="80" ry="30" fill="#ffffffaa"></ellipse>
+						</g>
+						<circle cx="650" cy="80" r="48" fill="url(#sun)" class="sun" />
+						<g class="hills">
+							<path d="M0 300 C150 220 250 360 400 300 C550 240 700 340 800 300 L800 400 L0 400 Z" fill="#10b981"></path>
+							<path d="M0 330 C150 260 300 380 450 320 C600 260 700 380 800 330 L800 400 L0 400 Z" fill="#059669"></path>
+						</g>
+					</svg>
+				</div>
+			</div>
+		</section>
+
+		<section id="features" class="features container">
+			<h3>Features</h3>
+			<div class="cards">
+				<article class="card">
+					<h4>Responsive</h4>
+					<p>Looks great on phones, tablets, and desktops.</p>
+				</article>
+				<article class="card">
+					<h4>Customizable</h4>
+					<p>Easy variables and simple structure for fast tweaks.</p>
+				</article>
+				<article class="card">
+					<h4>Lightweight</h4>
+					<p>No heavy frameworks — just HTML, CSS, and a tiny script.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="about" class="about">
+			<div class="container">
+				<h3>About this project</h3>
+				<p>This small project is intended as a charming, modern landing page starter. Use it as a demo, portfolio piece, or teaching example.</p>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">© 2026 Hill — Crafted with care</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

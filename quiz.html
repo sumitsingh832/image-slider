@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Interactive Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <!-- Start Page -->
+    <div id="startPage" class="page active">
+        <div class="container">
+            <div class="quiz-header">
+                <h1>Quiz Master</h1>
+                <p>Test your JavaScript knowledge!</p>
+            </div>
+            <div class="start-content">
+                <p>Welcome to Quiz Master! This interactive quiz will test your knowledge of JavaScript concepts including variables, functions, DOM manipulation, arrays, objects, loops, and more.</p>
+                <p><strong>Number of Questions:</strong> 2</p>
+                <p><strong>Format:</strong> Multiple choice</p>
+                <button id="startBtn" class="btn btn-primary">Start Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Page -->
+    <div id="quizPage" class="page">
+        <div class="container">
+            <div class="quiz-header">
+                <h1>Quiz Master</h1>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <p id="questionCounter">Question <span id="currentQuestion">1</span> of <span id="totalQuestions">5</span></p>
+            </div>
+
+            <div class="quiz-content">
+                <h2 id="questionText"></h2>
+                <div id="optionsContainer" class="options-container"></div>
+                <div class="quiz-navigation">
+                    <button id="nextBtn" class="btn btn-secondary" disabled>Next Question</button>
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <p>Score: <span id="scoreDisplay">0</span> / <span id="maxScore">2</span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Page -->
+    <div id="resultsPage" class="page">
+        <div class="container">
+            <div class="quiz-header">
+                <h1>Quiz Master</h1>
+                <p>Quiz Complete!</p>
+            </div>
+
+            <div class="results-content">
+                <div class="score-circle">
+                    <div class="score-number">
+                        <span id="finalScore">0</span>/<span id="finalTotal">5</span>
+                    </div>
+                </div>
+                <h2 id="resultMessage"></h2>
+                <p id="resultDetail"></p>
+                
+                <div class="results-summary">
+                    <h3>Summary</h3>
+                    <div id="summaryContainer"></div>
+                </div>
+
+                <div class="results-buttons">
+                    <button id="restartBtn" class="btn btn-primary">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
